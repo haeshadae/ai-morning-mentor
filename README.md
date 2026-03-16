@@ -8,6 +8,7 @@ Every morning at 7:00am, a unique inspirational message is generated,
 converted into natural speech, and delivered directly to my inbox —
 creating a lightweight, intentional start to the day.
 
+🎥 **Demo Video:** [Watch the demo](https://www.loom.com/share/e7236c3a37844dc3bb4a39ba7beedfca)
 ---
 
 ## ✨ What It Does
